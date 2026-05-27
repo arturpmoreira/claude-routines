@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Daily themed educational email routine powered by Claude."""
+"""Daily themed educational email routine powered by Claude.
+
+Envio (executado pelo Claude Code após gerar o conteúdo):
+  1. Gmail MCP  → mcp__Gmail__create_draft / send  (preferencial)
+  2. Zapier     → mcp__Zapier__gmail_send_email     (fallback se MCP falhar)
+"""
 
 import json
 import os
