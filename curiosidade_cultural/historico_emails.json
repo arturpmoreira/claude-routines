@@ -1,0 +1,61 @@
+[
+  {
+    "data": "2026-06-18",
+    "tema": "Artes",
+    "subtema": "Impressionismo",
+    "assunto": "Impressionismo: a revolução que nasceu de uma crítica 🎨",
+    "enviado": false,
+    "nota": "sessão anterior registrou como enviado, mas não há mensagem correspondente em Gmail Sent nem rascunho sobrevivente — conteúdo provavelmente perdido."
+  },
+  {
+    "data": "2026-06-22",
+    "tema": "Gastronomia",
+    "subtema": "A Reação de Maillard",
+    "assunto": "A Reação de Maillard: por que alimentos dourados são irresistíveis 🍽️",
+    "enviado": false,
+    "nota": "sessão anterior registrou como enviado, mas não há mensagem correspondente em Gmail Sent nem rascunho sobrevivente — conteúdo provavelmente perdido."
+  },
+  {
+    "data": "2026-06-23",
+    "tema": "Gastronomia",
+    "subtema": "Umami: O Quinto Sabor",
+    "assunto": "Umami: o sabor misterioso que está em tudo 🍽️",
+    "enviado": false,
+    "nota": "sessão anterior registrou como enviado, mas não há mensagem correspondente em Gmail Sent nem rascunho sobrevivente — conteúdo provavelmente perdido."
+  },
+  {
+    "data": "2026-06-29",
+    "tema": "Gastronomia",
+    "subtema": "Fermentação",
+    "assunto": "🍽️ Gastronomia da Semana: Fermentação — a alquimia invisível da cozinha",
+    "enviado": false,
+    "nota": "sem rascunho sobrevivente em Gmail — conteúdo provavelmente perdido."
+  },
+  {
+    "data": "2026-07-01",
+    "tema": "História",
+    "subtema": "Guerra Anglo-Zanzibari de 1896 (a guerra mais curta da história)",
+    "assunto": "🏛️ A guerra que acabou antes das dez da manhã",
+    "enviado": false,
+    "draft_id": "r1957866734953959599",
+    "nota": "ainda como rascunho no Gmail, nunca enviado."
+  },
+  {
+    "data": "2026-07-07",
+    "tema": "Música",
+    "subtema": "A invenção do piano por Cristofori",
+    "assunto": "🎵 O instrumento que nasceu de uma reclamação",
+    "enviado": false,
+    "draft_id": "r-2664257543055448079",
+    "nota": "ainda como rascunho no Gmail, nunca enviado."
+  },
+  {
+    "data": "2026-07-13",
+    "tema": "Gastronomia",
+    "subtema": "Edmond Albius e a polinização manual da baunilha",
+    "assunto": "🍽️ O menino de 12 anos que \"casou\" a baunilha com os próprios dedos",
+    "enviado": false,
+    "draft_id": "r3714420472842847822",
+    "nota": "mcp__Zapier__gmail_send_email deu timeout 3x seguidas; email salvo como rascunho no Gmail via mcp__Gmail__create_draft para envio manual."
+  }
+]
